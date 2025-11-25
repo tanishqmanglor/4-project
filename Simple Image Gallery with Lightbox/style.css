@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+  }
+  html,
+  body{
+    width: 100%;
+    height: 100%;
+     background-size: cover;
+     background: #E91E63;
+     color: #000;
+
+  }
+  @font-face {
+    font-family: "d";
+    src: url("./Angelos.ttf");
+  }
+  @font-face {
+    font-family: "x";
+    src: url("./Playsetan-Regular.ttf");
+
+  }
+@font-face {
+  font-family: "y";
+  src: url("./RushDriver-Italic.otf");
+}
+@font-face {
+  font-family: "a";
+  src: url("./Gathenia.otf");
+}
+
+@font-face {
+  font-family: "b";
+  src: url("./MegasariDemoRegular.ttf");
+}
+@font-face {
+  font-family: "piyush";
+  src: url("./Roasting\ Script.otf");
+}
+
+
+
+
+body::-webkit-scrollbar{
+
+display: none;
+
+}
+
+  nav{
+    
+    overflow: hidden;
+ height: 12vh;
+ width: 100vw;
+background-color:#f9f7f7;
+align-content: center;
+border-bottom: 3px solid #DADADA;
+display: flex;
+justify-content: space-around;
+padding: 10px;
+align-items: center;
+
+  }
+  div{
+display: flex;
+padding: 20px;
+gap: 40px;
+
+
+  }
+
+  .link{
+ font-size: 35px;
+ font-family: "b";
+ font-weight: 900;
+ color: black;
+ text-decoration: none;
+color: #878484;
+
+
+  }
+
+  h1{
+
+font-family: "a";
+font-size: 55px;
+padding: 20px;
+font-weight: 100;
+color: black;
+/* -webkit-text-stroke: 0.5px #df0052; */
+  }
+
+  .logo-img{
+
+height: 20%;
+width: 20%;
+object-fit: cover;
+margin-left: 60%;
+
+
+  }
+.title{
+color: #000;
+font-family: "d";
+font-size: 150px;
+padding: 60px 80px;
+color: #FFF8E1;
+
+
+}
+.gallery{
+
+  width: 100%;
+
+
+}
+.frame{
+  
+padding: 40px;
+background: #FFF8E1; 
+display: flex;
+justify-content: space-around;
+align-items: center;
+flex-wrap: wrap;
+
+border-radius: 12px;
+
+gap: 100px;
+width: 150rem;
+
+object-fit: cover;
+}
+
+.upper-img{
+overflow: hidden;
+background: #ffff;
+height: 10%;
+width: 30%;
+object-fit: cover;
+box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.741);
+
+}
+.img-frame{
+
+height: 100%;
+width: 100%;
+object-fit: cover;
+
+
+
+
+}
+.img-frame:hover{
+
+  scale: 1.1;
+transition: ease-in 0.5s ;
+
+}
+
+
+.box{
+ 
+position: fixed;
+top: 0;
+  left: 0;
+margin-left: 34%;
+margin-top: 3%;
+width: 30% ;
+height: 80%;
+
+  background-size: cover;
+  background-position: center;
+  z-index: 1000;
+background-position: center;
+object-fit: cover;
+border-radius: 20px;
+border: 2px solid #ffff;
+
+
+filter: none;
+}

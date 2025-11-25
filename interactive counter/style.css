@@ -1,0 +1,63 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+  }
+  html,
+  body{
+    width: 100%;
+    height: 100%;
+     background-size: cover;
+     background: rgb(234, 236, 236);
+     color: #000;
+
+
+
+
+  }
+main{
+height: 100vh;
+width: 100vw;
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+}
+  .btn {
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 12px;
+    background-color: royalblue;
+    color: #ffff;
+    border: none;
+
+  }
+
+
+  button:hover{
+background-color: rgb(39, 78, 195);
+
+
+
+
+  }
+  button:active{
+
+scale: 0.95;
+
+  }
+
+  h1{
+
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 20px ;
+
+
+
+  }
